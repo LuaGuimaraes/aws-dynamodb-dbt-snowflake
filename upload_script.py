@@ -22,8 +22,8 @@ def read_csv(csv_file, list):
 
 
 if __name__ == "__main__":
-    table_name = "USINDSSP2020"
-    file_name = "USINDSSP2020.csv"
+    table_name = "EXRATESCC2018"
+    file_name = "EXRATESCC2018.csv"
     items = []
 
     read_csv(file_name, items)
