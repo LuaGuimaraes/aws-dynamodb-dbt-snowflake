@@ -14,11 +14,12 @@ def batch_write(table_name, items):
     return True
 
 
-def read_csv(csv_file, list):
-    rows = csv.DictReader(open(csv_file, encoding="utf-8"))
+def read_csv(csv_file, items):
+    with open(csv_file, encoding="utf-8") as file:
+        rows = csv.DictReader(file)
 
-    for row in rows:
-        list.append(row)
+        for row in rows:
+            items.append(row)
 
 
 if __name__ == "__main__":
